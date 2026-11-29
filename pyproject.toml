@@ -16,10 +16,11 @@ dependencies = ["pydantic-settings>=2,<3"]
 vet3d-check = "vet3d.bootstrap:main"
 vet3d-agent = "vet3d.bootstrap:agent_main"
 vet3d-task = "vet3d.bootstrap:task_main"
+vet3d-generate = "vet3d.bootstrap:generation_main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/vet3d"]
 
 # 产品源码包只携带实际 Python 实现与本条目测试，不迁入 Hi3D 发行原件。
 [tool.hatch.build.targets.sdist]
-include = ["/src/vet3d", "/tests/bootstrap", "/tests/codex_app_server", "/tests/tasks", "/pyproject.toml", "/uv.lock"]
+include = ["/src/vet3d", "/tests/bootstrap", "/tests/codex_app_server", "/tests/tasks", "/tests/tokenhub_3d", "/pyproject.toml", "/uv.lock"]

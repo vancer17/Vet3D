@@ -9,7 +9,7 @@ Vet3D 面向 BFF 提供动物外观资产服务。目标是从普通 RGB 照片�
 
 ## 当前基线
 
-当前保留 Hi3D Agent 1.2.11 的逆向分析、参考归档、盘点与验证工具，并已实现 [R01 本地装配与环境检查](docs/vet3d/local-environment.md)、[R02 原生 Agent 接入](docs/vet3d/native-agent.md)及 [R03 应用级任务接口与本地入口](docs/vet3d/task-interface.md)。R02 已取得 DeepSeek、原生工具、实际图片、自主修订及限定会话接续的本机证据；R03 提供明确要求提交、原生答复查询和指定候选文件观察，文件可读不等于验收通过。HTTP／BFF、真实照片粗模和动物资产能力尚未接通。参考工具仍保留原有入口和依赖条件。
+当前保留 Hi3D Agent 1.2.11 的逆向分析、参考归档、盘点与验证工具，并已实现 [R01 本地装配与环境检查](docs/vet3d/local-environment.md)、[R02 原生 Agent 接入](docs/vet3d/native-agent.md)、[R03 应用级任务接口与本地入口](docs/vet3d/task-interface.md)及 [R04 真实生成服务接入](docs/vet3d/generation-service.md)。R02 已取得 DeepSeek、原生工具、实际图片、自主修订及限定会话接续的本机证据；R03 提供明确要求提交、原生答复查询和指定候选文件观察。R04 已实测 TokenHub Hi3D 3.0 单图生成、原作业取件及独立 Blender 回读，供后续检查和授权修订使用；运行中协议修正、调用边界偏离、两轮过程及外观缺陷在其契约中保留，不宣称稳定动物交付。文件可读不等于验收通过，HTTP／BFF、后续动物处理及正式交付尚未接通。参考工具仍保留原有入口和依赖条件。
 
 旧 L0～L9 实施规划、绑定模板和阶段放行要求已撤销。旧产品分支、PR、ADR、实施卡与测试记录保留在 Git 历史中，不自动成为新实现的规范、前置依赖或完成证明；不为保留旧接口而增加兼容层。
 

@@ -7,9 +7,11 @@ from .assembly import Settings, check_environment, main
 from .process import ProbeError, run_probe_process
 from .agent import AgentSettings, agent_main, assemble_agent, read_association, run_agent, session_directory
 from .task import task_main
+from .generation import assemble_generation, generation_main
 
 __all__ = [
     "Settings", "check_environment", "main", "ProbeError", "run_probe_process",
     "AgentSettings", "agent_main", "assemble_agent", "read_association", "run_agent", "session_directory",
     "task_main",
+    "assemble_generation", "generation_main",
 ]
