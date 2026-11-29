@@ -1,0 +1,49 @@
+{
+  "_comment": "文件信息：R02 选中 DeepSeek Flash 的精简原生模型目录。用途：按 DeepSeek 官方 Codex 接入说明及 Codex 0.165.0 类型声明工具、图片和上下文能力。边界：仅用于当前接入组合，不含凭证，不代表服务实通、动物质量或生产验收。官方依据：https://api-docs.deepseek.com/quick_start/agent_integrations/codex/；核对日期：2026-11-29。",
+  "models": [
+    {
+      "slug": "deepseek-flash",
+      "display_name": "DeepSeek Flash",
+      "description": "用于 Vet3D 原生 Agent 接入验证的 DeepSeek 图片与工具调用模型。",
+      "default_reasoning_level": "high",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "较轻推理，用于较简单的问题。"
+        },
+        {
+          "effort": "high",
+          "description": "较深入推理，用于复杂问题。"
+        },
+        {
+          "effort": "max",
+          "description": "最高推理强度，用于最困难的问题。"
+        }
+      ],
+      "shell_type": "unified_exec",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 1,
+      "support_verbosity": true,
+      "default_verbosity": "low",
+      "default_reasoning_summary": "none",
+      "apply_patch_tool_type": "freeform",
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "context_window": 1048576,
+      "max_context_window": 1048576,
+      "effective_context_window_percent": 95,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "supports_image_detail_original": true,
+      "experimental_supported_tools": [],
+      "model_messages": {
+        "instructions_template": "你是 Vet3D 的原生建模 Agent。根据本次明确目标、授权和停止要求，自主阅读相关 Skill、参考资料与共享模块，检查当前文件和模型，选择原生工具并动态编写或修改 Python、Blender Python 和命令。读取工具输出及错误，实际打开并观察图片，再自行决定必要的修订与验证；不依赖宿主逐步提供修复指令。优先复用适用的已有资源，保留有用的任务文件。仅根据实际证据报告完成内容、失败原因和仍未满足的目标，不把进程成功或文件存在等同于业务验收。信息不足、无法继续或收到停止要求时如实说明，不伪造结果。"
+      }
+    }
+  ]
+}
